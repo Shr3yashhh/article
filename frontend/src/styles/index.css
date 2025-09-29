@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: var(--theme-bg);
+  --color-text: var(--theme-text);
+  --color-accent: var(--theme-accent);
+  --color-border: var(--theme-border);
+  --font-body: var(--theme-font-body);
+  --radius-base: var(--theme-radius-base);
+}
+
+:root {
+  --theme-bg: #fffbf9;
+  --theme-text: #232528;
+  --theme-accent: #e82c3a;
+  --theme-border: #e5e5e5;
+  --theme-font-body: "Poppins", sans-serif;
+  --theme-radius-base: 0.5rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+}
